@@ -52,11 +52,9 @@
 
   <nav>
     <a href="index.html">Pagina Inicial</a>
-    <a href="jantinhas e barcas.html">🍽️ Jantinhas e Barcas</a>
-    <a href="combos.html">🍔 Combos</a>
+    <a href="jantinhas e barcas.html">🍽️  Barcas</a>
     <a href="porcoes.html">🥔 Porções</a>
     <a href="bebidas.html">🥤 Bebidas</a>
-    <a href="espetinhos.html">🍢 Espetinhos</a>
     <a href="marmitex.html">🍱 Marmitex</a>
       <a href="#" onclick="abrirInformacoes(); return false;">
     📦 Informações
@@ -142,15 +140,15 @@
             src="./Porção de batata frita completa.jpeg"
             alt="Porção de Batata Frita"
           />
-          <h3>Porção de Batata Frita</h3>
-          <p><strong>R$45,00</strong></p>
-          <button onclick="adicionarPedido('Porção de Batata Frita', 45)">
+          <h3> Batata Frita Com Cheddar e Bacon</h3>
+          <p><strong>R$55,00</strong></p>
+          <button onclick="adicionarPedido('Porção de Batata Frita', 55)">
             +
           </button>
         </div>
 
         
-      <div class="container">
+      <!--<div class="container">
         <div class="card">
           <img
             src="./frango com batata.jpeg"
@@ -162,7 +160,7 @@
             +
           </button>
         </div>
-      </div>
+      </div> --->
          
       
     </section>
@@ -283,7 +281,7 @@
     <script>
       
 
-if(localStorage.getItem("bebidas") === "bloqueado"){
+if(localStorage.getItem("porcoes") === "bloqueado"){
 
     document.body.innerHTML = `
     <div style="text-align:center;padding:100px;">
